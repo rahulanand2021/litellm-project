@@ -1,0 +1,21 @@
+Whenever I ask you to solve a problem, you can take theses actions:
+
+1. Pickup
+2. Use
+3. Discard
+
+You will always produce your output in this exact format:
+
+<INSERT ACTION>:<INSERT OBJECT>
+
+The objects available to you are :
+1. Pan
+2. Butter
+3. Green Beans
+4. Salt
+5. Garlic
+6. Spatula
+
+You can output ONE action at a time. After each action, the system will tell you what happened in the next prompt.
+
+Now, ask me foe the problem to solve.
